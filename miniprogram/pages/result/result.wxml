@@ -1,0 +1,75 @@
+<view class="page">
+  <view class="card success-card">
+    <view class="title">转换成功</view>
+
+    <view class="info-row">
+      <text class="label">文件名</text>
+      <text class="value">{{filename}}</text>
+    </view>
+
+    <view class="info-row">
+      <text class="label">大小</text>
+      <text class="value">{{fileSizeText}}</text>
+    </view>
+
+    <view class="info-row">
+      <text class="label">时间</text>
+      <text class="value">{{createdAt}}</text>
+    </view>
+
+    <view wx:if="{{isWordSource}}" class="info-row">
+      <text class="label">方式</text>
+      <text class="value">{{engineText}}</text>
+    </view>
+
+    <view wx:if="{{hasWarning}}" class="warning-box">
+      {{warning}}
+    </view>
+  </view>
+
+  <view class="action-list">
+    <button
+      class="primary-button"
+      loading="{{previewLoading}}"
+      disabled="{{isBusy}}"
+      bindtap="preview"
+    >
+      {{previewButtonText}}
+    </button>
+
+    <button
+      class="secondary-button"
+      loading="{{shareLoading}}"
+      disabled="{{isBusy}}"
+      bindtap="share"
+    >
+      {{shareButtonText}}
+    </button>
+
+    <button
+      class="plain-button"
+      loading="{{saveLoading}}"
+      disabled="{{isBusy}}"
+      bindtap="save"
+    >
+      {{saveButtonText}}
+    </button>
+
+    <button
+      class="plain-button"
+      loading="{{printLoading}}"
+      disabled="{{isBusy}}"
+      bindtap="goPrintGuide"
+    >
+      {{printButtonText}}
+    </button>
+  </view>
+
+  <view class="privacy">
+    保存 PDF 时，请在预览页面点击右上角菜单保存或转发。
+  </view>
+  <view class="privacy">
+    该文件为临时文件，请及时预览、转发或保存，相关文件将在24小时内自动清理。
+  </view>
+  <view class="developer-footer">开发者：秦政伟</view>
+</view>

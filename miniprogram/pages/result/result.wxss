@@ -1,0 +1,45 @@
+.success-card {
+  margin-top: 20rpx;
+}
+
+.info-row {
+  border-bottom: 1rpx solid #edf2f7;
+  display: flex;
+  gap: 20rpx;
+  padding: 24rpx 0;
+}
+
+.info-row:last-child {
+  border-bottom: 0;
+}
+
+.label {
+  color: #718096;
+  flex: 0 0 96rpx;
+  font-size: 28rpx;
+}
+
+.value {
+  color: #243447;
+  flex: 1;
+  font-size: 28rpx;
+  text-align: right;
+  word-break: break-all;
+}
+
+.action-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  margin-top: 34rpx;
+}
+
+.warning-box {
+  background: #fff8e6;
+  border-radius: 10rpx;
+  color: #8a5a00;
+  font-size: 26rpx;
+  line-height: 1.5;
+  margin-top: 18rpx;
+  padding: 18rpx;
+}

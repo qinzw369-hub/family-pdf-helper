@@ -1,0 +1,31 @@
+<view class="page">
+  <view class="card">
+    <view class="title">如何打印 PDF</view>
+    <view class="subtitle">微信小程序暂不保证能直接连接所有打印机。</view>
+    <view class="muted">建议先导出 PDF，再使用以下方式打印：</view>
+
+    <view class="method">
+      <view class="method-title">方法一</view>
+      <view class="muted">转发到电脑微信，在电脑上打开 PDF 后打印。</view>
+    </view>
+    <view class="method">
+      <view class="method-title">方法二</view>
+      <view class="muted">转发给打印店或朋友帮忙打印。</view>
+    </view>
+    <view class="method">
+      <view class="method-title">方法三</view>
+      <view class="muted">用 WPS、文件管理器或手机系统打开 PDF 后打印。</view>
+    </view>
+    <view class="method">
+      <view class="method-title">方法四</view>
+      <view class="muted">如果手机已连接支持手机打印的打印机，可以在系统分享菜单中选择打印。</view>
+    </view>
+  </view>
+
+  <view class="action-list">
+    <button class="primary-button" loading="{{previewLoading}}" disabled="{{previewLoading || shareLoading}}" bindtap="preview">{{previewLoading ? '正在打开...' : '预览 PDF'}}</button>
+    <button class="secondary-button" loading="{{shareLoading}}" disabled="{{previewLoading || shareLoading}}" bindtap="share">{{shareLoading ? '正在准备...' : '转发 PDF'}}</button>
+    <button class="plain-button" disabled="{{previewLoading || shareLoading}}" bindtap="backHome">返回首页</button>
+  </view>
+  <view class="developer-footer">开发者：秦政伟</view>
+</view>

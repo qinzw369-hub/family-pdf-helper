@@ -1,0 +1,22 @@
+.intro,
+.file-card {
+  margin-bottom: 28rpx;
+}
+
+.choose-button,
+.submit-button {
+  margin-top: 26rpx;
+}
+
+.file-name {
+  color: #243447;
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 1.4;
+  word-break: break-all;
+}
+
+.progress-text {
+  margin-top: 12rpx;
+  text-align: center;
+}

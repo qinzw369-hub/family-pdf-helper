@@ -1,0 +1,29 @@
+<view class="page">
+  <view class="card intro">
+    <view class="title">图片转 PDF</view>
+    <view class="subtitle">请选择要合并的图片。</view>
+    <view class="muted">图片顺序就是 PDF 页码顺序。一次最多支持 8 张图片，建议单张图片不超过 10MB。</view>
+  </view>
+
+  <button class="plain-button choose-button" disabled="{{loading}}" bindtap="chooseImages">选择图片</button>
+
+  <view wx:if="{{images.length}}" class="image-list">
+    <view wx:for="{{images}}" wx:key="path" class="image-item">
+      <image class="thumb" src="{{item.path}}" mode="aspectFill"></image>
+      <view class="image-info">
+        <view class="image-title">第 {{index + 1}} 张</view>
+        <view class="image-name">{{item.name}}</view>
+      </view>
+      <view class="image-actions">
+        <view class="action-btn {{loading ? 'disabled' : ''}}" data-index="{{index}}" bindtap="moveUp">上移</view>
+        <view class="action-btn {{loading ? 'disabled' : ''}}" data-index="{{index}}" bindtap="moveDown">下移</view>
+        <view class="action-btn danger {{loading ? 'disabled' : ''}}" data-index="{{index}}" bindtap="removeImage">删除</view>
+      </view>
+    </view>
+  </view>
+
+  <button class="primary-button submit-button" loading="{{loading}}" disabled="{{loading}}" bindtap="generatePdf">{{loading ? '生成中...' : '生成 PDF'}}</button>
+  <view wx:if="{{status}}" class="status">{{status}}</view>
+  <view class="privacy">文件仅用于本次格式转换，转换完成后生成临时文件，相关文件将在24小时内自动删除。</view>
+  <view class="developer-footer">开发者：秦政伟</view>
+</view>

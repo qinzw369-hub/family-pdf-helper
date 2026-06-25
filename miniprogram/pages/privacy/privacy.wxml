@@ -1,0 +1,18 @@
+<view class="page">
+  <view class="card">
+    <view class="title">文件处理说明</view>
+    <view class="subtitle">亲友 PDF 助手用于图片和 Word 文档的格式转换。</view>
+
+    <view class="notice-list">
+      <view class="notice-item">无需登录。</view>
+      <view class="notice-item">不提供历史记录。</view>
+      <view class="notice-item">不提供云存储。</view>
+      <view class="notice-item">文件仅用于格式转换。</view>
+      <view class="notice-item">上传源文件和生成 PDF 将在24小时内自动删除。</view>
+      <view class="notice-item">文件不用于训练、分析或其他用途。</view>
+      <view class="notice-item">开发者：秦政伟。</view>
+    </view>
+  </view>
+
+  <view class="developer-footer">开发者：秦政伟</view>
+</view>

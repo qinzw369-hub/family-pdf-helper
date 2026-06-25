@@ -1,0 +1,21 @@
+<view class="page">
+  <view class="card intro">
+    <view class="title">Word 转 PDF</view>
+    <view class="subtitle">Word 转 PDF 使用高保真转换引擎，复杂排版请转换后预览确认。</view>
+    <view class="muted">建议上传 30MB 以内的 .docx 文件。如果文件很复杂，转换可能需要一些时间。</view>
+  </view>
+
+  <button class="plain-button choose-button" disabled="{{loading}}" bindtap="chooseDocx">选择 Word 文件</button>
+
+  <view wx:if="{{fileName}}" class="card file-card">
+    <view class="file-name">{{fileName}}</view>
+    <view class="muted">文件大小：{{fileSizeText}}</view>
+    <view class="muted">已选择 Word 文件</view>
+  </view>
+
+  <button class="primary-button submit-button" loading="{{loading}}" disabled="{{loading}}" bindtap="convertDocx">{{loading ? '转换中...' : '转换成 PDF'}}</button>
+  <view wx:if="{{status}}" class="status">{{status}}</view>
+  <view wx:if="{{loading}}" class="muted progress-text">转换进度：{{progress}}%</view>
+  <view class="privacy">文件仅用于本次格式转换，转换完成后生成临时文件，相关文件将在24小时内自动删除。</view>
+  <view class="developer-footer">开发者：秦政伟</view>
+</view>

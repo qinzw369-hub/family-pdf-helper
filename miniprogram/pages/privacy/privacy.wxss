@@ -1,0 +1,15 @@
+.notice-list {
+  margin-top: 28rpx;
+}
+
+.notice-item {
+  border-bottom: 1rpx solid #edf2f7;
+  color: #42526e;
+  font-size: 30rpx;
+  line-height: 1.6;
+  padding: 18rpx 0;
+}
+
+.notice-item:last-child {
+  border-bottom: none;
+}

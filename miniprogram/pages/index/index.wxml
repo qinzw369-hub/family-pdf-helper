@@ -1,0 +1,17 @@
+<view class="page home-page">
+  <view class="card hero">
+    <view class="title">亲友 PDF 助手</view>
+    <view class="subtitle">把图片或 Word 文档快速转换成 PDF，方便保存、转发和打印。</view>
+  </view>
+
+  <view class="actions">
+    <button class="primary-button" bindtap="goImageToPdf">图片转 PDF</button>
+    <button class="secondary-button" bindtap="goWordToPdf">Word 转 PDF</button>
+    <button class="plain-button" bindtap="goPrivacy">文件处理说明</button>
+  </view>
+
+  <view class="privacy">文件仅用于本次格式转换，转换完成后生成临时文件，相关文件将在24小时内自动删除。</view>
+  <button class="debug-button" loading="{{healthLoading}}" disabled="{{healthLoading || uploadTestLoading}}" bindtap="testBackendConnection">{{healthLoading ? '正在连接后端...' : '测试后端连接'}}</button>
+  <button class="debug-button upload-debug-button" loading="{{uploadTestLoading}}" disabled="{{healthLoading || uploadTestLoading}}" bindtap="testImageUpload">{{uploadTestLoading ? '正在上传图片...' : '测试图片上传'}}</button>
+  <view class="developer-footer">开发者：秦政伟</view>
+</view>

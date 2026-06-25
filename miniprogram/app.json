@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/image-to-pdf/image-to-pdf",
+    "pages/word-to-pdf/word-to-pdf",
+    "pages/result/result",
+    "pages/print-guide/print-guide",
+    "pages/privacy/privacy"
+  ],
+  "window": {
+    "navigationBarTitleText": "亲友 PDF 助手",
+    "navigationBarBackgroundColor": "#2f80ed",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f8fb"
+  },
+  "style": "v2"
+}

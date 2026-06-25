@@ -1,0 +1,18 @@
+.DS_Store
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime files
+server/uploads/
+server/outputs/
+deploy/certs/
+
+# WeChat devtools local/private settings
+miniprogram/project.private.config.json
